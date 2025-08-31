@@ -1,13 +1,13 @@
-# 🧮 Simple Calculator
+#  Simple Calculator
 
 A beginner-friendly calculator built with **Python** that performs basic arithmetic operations such as addition, subtraction, multiplication, and division.
 
-## ✨ Features
+##  Features
 - Add, subtract, multiply, divide numbers  
 - Simple and easy-to-use interface  
 - Beginner-friendly project for learning Python basics  
 
-## 🚀 Getting Started
+##  Getting Started
 Clone the repository and run the script:
 
 ```bash
